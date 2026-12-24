@@ -28,4 +28,7 @@ instructions.
   application flash.
 - There are no tests and no linter. CI (`.github/workflows/build.yml`) builds the firmware with avr-gcc 7.3.0 on every
   push to `master` and every pull request.
+- Pull requests from forks run no CI job: this repo is public and the runners are our own. GitHub shows the skipped
+  checks as passed, and a fork can edit the workflows, so read the whole diff (`.github/` too) before approving a run,
+  then push the commits to a branch here to run CI.
 - Build output (`build/`, `grbl.hex`) is git-ignored; never commit it.
