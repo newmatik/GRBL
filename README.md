@@ -77,7 +77,7 @@ make AVR_TOOLCHAIN=/path/to/avr-gcc/bin
 
 This produces `grbl.hex` in the project root directory. The build output shows the firmware size. `text` plus `data` must not exceed 32,256 bytes: the ATmega328P has 32,768 bytes of flash and the Arduino Uno bootloader occupies 512 of them. `make` fails if the image is larger, which is what happens with avr-gcc 9 or newer.
 
-Every push to `master` and every pull request is built with avr-gcc 7.3.0 by the GitHub Actions workflow in `.github/workflows/build.yml`.
+Every push to `master` and every pull request from a branch in this repository is built with avr-gcc 7.3.0 by the GitHub Actions workflow in `.github/workflows/build.yml`.
 
 ## Flash to Arduino Uno
 
